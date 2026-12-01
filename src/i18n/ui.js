@@ -92,7 +92,7 @@ export const ui = {
     ],
     skills: [
       ['Desarrollo de conceptos creativos y storytelling visual', 'Análisis de tendencias y referencias culturales', 'Dirección creativa aplicada a moda y proyectos editoriales', 'Construcción de identidad visual y narrativas coherentes'],
-      ['Creación y planificación de estilismos', 'Asesoría de imagen y construcción de looks', 'Selección de vestuario, accesorios y paletas cromáticas', 'Coordinación de looks para shootings y campañas'],
+      ['Creación y planificación de estilismos', 'Asesoría de imagen y construcción de looks', 'Selección de vestuario, accesorios y paletas cromáticas', 'Coordinación de looks para shootings y campañas', 'Selección de prendas para editoriales de revistas como Telva o Clara'],
       ['Organización y preparación de sesiones fotográficas', 'Trabajo con artistas, modelos y equipos creativos', 'Coordinación de proyectos editoriales e independientes', 'Capacidad de adaptación a distintos estilos y briefs creativos'],
       ['Portadas de revista y editoriales de moda', 'Campañas y proyectos de marca', 'Styling para artistas emergentes', 'Sesiones de test y portfolio de modelos'],
     ],
@@ -134,7 +134,7 @@ export const ui = {
     ],
     skills: [
       ['Creative concept development and visual storytelling', 'Trend analysis and cultural references', 'Creative direction for fashion and editorial projects', 'Building visual identity and coherent narratives'],
-      ['Creating and planning looks', 'Image consulting and look building', 'Selecting wardrobe, accessories and colour palettes', 'Coordinating looks for shoots and campaigns'],
+      ['Creating and planning looks', 'Image consulting and look building', 'Selecting wardrobe, accessories and colour palettes', 'Coordinating looks for shoots and campaigns', 'Garment selection for editorials in magazines such as Telva or Clara'],
       ['Organising and preparing photo shoots', 'Working with artists, models and creative teams', 'Coordinating editorial and independent projects', 'Adapting to different styles and creative briefs'],
       ['Magazine covers and fashion editorials', 'Campaigns and brand projects', 'Styling for emerging artists', 'Model test shoots and portfolios'],
     ],
